@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja | Austrália Intercâmbios</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body id="topo">
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="logo" href="../index.html">AUSTRÁLIA <span>INTERCÂMBIOS</span></a>
+            <nav class="menu">
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html" class="ativo">Loja</a>
+                <a href="contato.html">Contato</a>
+                <a href="carrinho.html" class="menu-carrinho" id="carrinho-topo">Carrinho (<span id="carrinho-qtd">0</span>) <span class="menu-total" id="carrinho-total">A$ 0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="faixa">
+        <div class="faixa-interno">
+            <h1>Loja</h1>
+            <p>Escolha o plano, a hospedagem e a passagem. Contratando os três juntos, você ganha 5% de desconto.</p>
+        </div>
+    </section>
+
+    <section class="bloco">
+        <div class="conteudo">
+            <div class="chips"><a href="#planos">Planos</a><a href="#hospedagem">Hospedagem</a><a href="#passagens">Passagens</a></div>
+            <p class="aviso" role="status" aria-live="polite"></p>
+            <div class="bloco-loja" id="planos">
+                <h3>Planos de intercâmbio</h3>
+                <div class="vitrine">
+                <article class="item">
+                    <div class="item-foto"><img src="../img/imagem1.jpg" alt="Sydney vista de cima"><span class="etiqueta">Plano</span></div>
+                    <div class="item-corpo">
+                        <h3>Intercâmbio de Estudo</h3>
+                        <p>Curso de inglês de 12 semanas em uma escola na Austrália.</p>
+                        <p class="preco">A$ 4.800 <small>por pessoa</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-estudo.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="estudo" data-nome="Intercâmbio de Estudo" data-tipo="plano" data-preco="4800" data-unidade="pessoa" data-img="imagem1.jpg" data-qtd="1">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-foto"><img src="../img/imagem2.jpg" alt="Canguru na praia"><span class="etiqueta">Plano</span></div>
+                    <div class="item-corpo">
+                        <h3>Estudo + Trabalho</h3>
+                        <p>6 meses de curso com orientação sobre as regras de trabalho.</p>
+                        <p class="preco">A$ 8.900 <small>por pessoa</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-estudo-trabalho.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="estudo-trabalho" data-nome="Estudo + Trabalho" data-tipo="plano" data-preco="8900" data-unidade="pessoa" data-img="imagem2.jpg" data-qtd="1">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-foto"><img src="../img/imagem4.jpg" alt="Harbour Bridge em Sydney"><span class="etiqueta">Plano</span></div>
+                    <div class="item-corpo">
+                        <h3>Work & Travel</h3>
+                        <p>12 meses na Austrália: curso inicial, currículo e busca de vagas.</p>
+                        <p class="preco">A$ 12.500 <small>por pessoa</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-work-travel.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="work-travel" data-nome="Work & Travel" data-tipo="plano" data-preco="12500" data-unidade="pessoa" data-img="imagem4.jpg" data-qtd="1">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </div>
+            <div class="bloco-loja" id="hospedagem">
+                <h3>Hospedagem</h3>
+                <div class="vitrine">
+                <article class="item">
+                    <div class="item-foto"><img src="../img/sydney.jpg" alt="Opera House em Sydney"><span class="etiqueta">Hospedagem</span></div>
+                    <div class="item-corpo">
+                        <h3>Hospedagem em Sydney</h3>
+                        <p>Quarto individual em casa de família em Sydney. Preço por semana.</p>
+                        <p class="preco">A$ 350 <small>por semana</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-hosp-sydney.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="hosp-sydney" data-nome="Hospedagem em Sydney" data-tipo="hospedagem" data-preco="350" data-unidade="semana" data-img="sydney.jpg" data-qtd="12">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-foto"><img src="../img/goldcoast.jpg" alt="Praias de Gold Coast"><span class="etiqueta">Hospedagem</span></div>
+                    <div class="item-corpo">
+                        <h3>Hospedagem em Gold Coast</h3>
+                        <p>Quarto individual em casa de família em Gold Coast. Preço por semana.</p>
+                        <p class="preco">A$ 280 <small>por semana</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-hosp-goldcoast.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="hosp-goldcoast" data-nome="Hospedagem em Gold Coast" data-tipo="hospedagem" data-preco="280" data-unidade="semana" data-img="goldcoast.jpg" data-qtd="12">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-foto"><img src="../img/perth.jpg" alt="Cidade de Perth"><span class="etiqueta">Hospedagem</span></div>
+                    <div class="item-corpo">
+                        <h3>Hospedagem em Perth</h3>
+                        <p>Quarto individual em casa de família em Perth. Preço por semana.</p>
+                        <p class="preco">A$ 250 <small>por semana</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-hosp-perth.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="hosp-perth" data-nome="Hospedagem em Perth" data-tipo="hospedagem" data-preco="250" data-unidade="semana" data-img="perth.jpg" data-qtd="12">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </div>
+            <div class="bloco-loja" id="passagens">
+                <h3>Passagens (ida e volta)</h3>
+                <div class="vitrine">
+                <article class="item">
+                    <div class="item-foto"><img src="../img/sydney.jpg" alt="Opera House em Sydney"><span class="etiqueta">Passagem</span></div>
+                    <div class="item-corpo">
+                        <h3>Passagem para Sydney</h3>
+                        <p>Ida e volta, São Paulo para Sydney, classe econômica.</p>
+                        <p class="preco">A$ 2.400 <small>por passageiro</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-voo-sydney.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="voo-sydney" data-nome="Passagem para Sydney" data-tipo="passagem" data-preco="2400" data-unidade="passageiro" data-img="sydney.jpg" data-qtd="1">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-foto"><img src="../img/goldcoast.jpg" alt="Praias de Gold Coast"><span class="etiqueta">Passagem</span></div>
+                    <div class="item-corpo">
+                        <h3>Passagem para Gold Coast</h3>
+                        <p>Ida e volta, São Paulo para Gold Coast, classe econômica.</p>
+                        <p class="preco">A$ 2.300 <small>por passageiro</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-voo-goldcoast.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="voo-goldcoast" data-nome="Passagem para Gold Coast" data-tipo="passagem" data-preco="2300" data-unidade="passageiro" data-img="goldcoast.jpg" data-qtd="1">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="item">
+                    <div class="item-foto"><img src="../img/perth.jpg" alt="Cidade de Perth"><span class="etiqueta">Passagem</span></div>
+                    <div class="item-corpo">
+                        <h3>Passagem para Perth</h3>
+                        <p>Ida e volta, São Paulo para Perth, classe econômica.</p>
+                        <p class="preco">A$ 2.700 <small>por passageiro</small></p>
+                        <div class="item-acoes">
+                            <a class="botao botao-azul" href="produto-voo-perth.html">Detalhes</a>
+                            <button type="button" class="botao btn-adicionar" data-id="voo-perth" data-nome="Passagem para Perth" data-tipo="passagem" data-preco="2700" data-unidade="passageiro" data-img="perth.jpg" data-qtd="1">Adicionar</button>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="#topo" class="voltar">Voltar ao topo</a>
+
+    <footer class="rodape">
+        <div class="rodape-grid">
+            <div>
+                <h4>Austrália Intercâmbios</h4>
+                <p>Planos de intercâmbio, hospedagem e passagem para Sydney, Gold Coast e Perth.</p>
+            </div>
+            <div>
+                <h4>Páginas</h4>
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html">Loja</a>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <a href="contato.html">Fale com a gente</a>
+            </div>
+        </div>
+        <p class="rodape-fim">Austrália Intercâmbios | Participantes: Arthur João Ganzer e Christian Nicolao</p>
+    </footer>
+
+    <script src="../js/carrinho.js"></script>
+</body>
+</html>

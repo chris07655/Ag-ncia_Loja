@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intercâmbio de Estudo | Austrália Intercâmbios</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body id="topo">
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="logo" href="../index.html">AUSTRÁLIA <span>INTERCÂMBIOS</span></a>
+            <nav class="menu">
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html" class="ativo">Loja</a>
+                <a href="contato.html">Contato</a>
+                <a href="carrinho.html" class="menu-carrinho" id="carrinho-topo">Carrinho (<span id="carrinho-qtd">0</span>) <span class="menu-total" id="carrinho-total">A$ 0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="faixa">
+        <div class="faixa-interno">
+            <p class="trilha"><a href="loja.html">Loja</a> / Intercâmbio de Estudo</p>
+            <h1>Intercâmbio de Estudo</h1>
+            <p>Curso de inglês de 12 semanas em uma escola na Austrália.</p>
+        </div>
+    </section>
+
+    <section class="bloco">
+        <div class="conteudo">
+            <div class="produto-grid">
+                <div class="galeria">
+                    <div class="principal"><img src="../img/imagem1.jpg" alt="Sydney vista de cima"></div>
+                    <div class="miniaturas"><img src="../img/corais.jpg" alt="Recifes de coral vistos de cima"><img src="../img/taronga-zoo.jpg" alt="Girafa no Taronga Zoo com a Opera House ao fundo"><img src="../img/aquario2.jpg" alt="Criança olhando o túnel de um aquário"></div>
+                </div>
+                <div class="produto-dados">
+                    <h2>Sobre este produto</h2>
+                    <p>Ideal para quem quer aprender inglês vivendo na Austrália. O plano reúne o curso de idiomas e a orientação da nossa equipe em todas as etapas, da matrícula até a chegada.</p>
+                    <ul class="lista-inclui">
+                        <li>Curso de inglês de 12 semanas</li>
+                        <li>Orientação sobre o visto de estudante</li>
+                        <li>Apoio na matrícula na escola</li>
+                        <li>Suporte da equipe durante o intercâmbio</li>
+                    </ul>
+                    <div class="caixa-compra">
+                        <p class="preco">A$ 4.800 <small>por pessoa</small></p>
+                        <label for="quantidade">Quantidade de pessoas</label>
+                        <input type="number" id="quantidade" min="1" max="10" value="1">
+                        <p class="total-linha">Total: <b id="total-preview">A$ 4.800</b></p>
+                        <button type="button" class="botao btn-adicionar" data-id="estudo" data-nome="Intercâmbio de Estudo" data-tipo="plano" data-preco="4800" data-unidade="pessoa" data-img="imagem1.jpg" data-qtd="1">Adicionar ao carrinho</button>
+                        <p class="aviso" role="status" aria-live="polite"></p>
+                    </div>
+                    <p><a href="loja.html">Voltar para a loja</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="#topo" class="voltar">Voltar ao topo</a>
+
+    <footer class="rodape">
+        <div class="rodape-grid">
+            <div>
+                <h4>Austrália Intercâmbios</h4>
+                <p>Planos de intercâmbio, hospedagem e passagem para Sydney, Gold Coast e Perth.</p>
+            </div>
+            <div>
+                <h4>Páginas</h4>
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html">Loja</a>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <a href="contato.html">Fale com a gente</a>
+            </div>
+        </div>
+        <p class="rodape-fim">Austrália Intercâmbios | Participantes: Arthur João Ganzer e Christian Nicolao</p>
+    </footer>
+
+    <script src="../js/carrinho.js"></script>
+    <script src="../js/produto.js"></script>
+</body>
+</html>

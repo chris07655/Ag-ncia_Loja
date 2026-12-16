@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passagem para Perth | Austrália Intercâmbios</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body id="topo">
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="logo" href="../index.html">AUSTRÁLIA <span>INTERCÂMBIOS</span></a>
+            <nav class="menu">
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html" class="ativo">Loja</a>
+                <a href="contato.html">Contato</a>
+                <a href="carrinho.html" class="menu-carrinho" id="carrinho-topo">Carrinho (<span id="carrinho-qtd">0</span>) <span class="menu-total" id="carrinho-total">A$ 0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="faixa">
+        <div class="faixa-interno">
+            <p class="trilha"><a href="loja.html">Loja</a> / Passagem para Perth</p>
+            <h1>Passagem para Perth</h1>
+            <p>Ida e volta, São Paulo para Perth, classe econômica.</p>
+        </div>
+    </section>
+
+    <section class="bloco">
+        <div class="conteudo">
+            <div class="produto-grid">
+                <div class="galeria">
+                    <div class="principal"><img src="../img/perth.jpg" alt="Cidade de Perth"></div>
+                    <div class="miniaturas"><img src="../img/quokka.jpg" alt="Quokka sorrindo"><img src="../img/surf.jpg" alt="Surfista em onda grande"><img src="../img/imagem2.jpg" alt="Canguru na praia"></div>
+                </div>
+                <div class="produto-dados">
+                    <h2>Sobre este produto</h2>
+                    <p>Passagem aérea de ida e volta de São Paulo até Perth, em classe econômica. O preço é por passageiro.</p>
+                    <ul class="lista-inclui">
+                        <li>Ida e volta de São Paulo para Perth</li>
+                        <li>Classe econômica</li>
+                        <li>Bagagem despachada</li>
+                        <li>Preço por passageiro</li>
+                    </ul>
+                    <div class="caixa-compra">
+                        <p class="preco">A$ 2.700 <small>por passageiro</small></p>
+                        <label for="quantidade">Número de passageiros</label>
+                        <input type="number" id="quantidade" min="1" max="10" value="1">
+                        <p class="total-linha">Total: <b id="total-preview">A$ 2.700</b></p>
+                        <button type="button" class="botao btn-adicionar" data-id="voo-perth" data-nome="Passagem para Perth" data-tipo="passagem" data-preco="2700" data-unidade="passageiro" data-img="perth.jpg" data-qtd="1">Adicionar ao carrinho</button>
+                        <p class="aviso" role="status" aria-live="polite"></p>
+                    </div>
+                    <p><a href="loja.html">Voltar para a loja</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="#topo" class="voltar">Voltar ao topo</a>
+
+    <footer class="rodape">
+        <div class="rodape-grid">
+            <div>
+                <h4>Austrália Intercâmbios</h4>
+                <p>Planos de intercâmbio, hospedagem e passagem para Sydney, Gold Coast e Perth.</p>
+            </div>
+            <div>
+                <h4>Páginas</h4>
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html">Loja</a>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <a href="contato.html">Fale com a gente</a>
+            </div>
+        </div>
+        <p class="rodape-fim">Austrália Intercâmbios | Participantes: Arthur João Ganzer e Christian Nicolao</p>
+    </footer>
+
+    <script src="../js/carrinho.js"></script>
+    <script src="../js/produto.js"></script>
+</body>
+</html>

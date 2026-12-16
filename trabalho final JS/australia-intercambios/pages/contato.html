@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Austrália Intercâmbios</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body id="topo">
+    <header class="topo">
+        <div class="topo-interno">
+            <a class="logo" href="../index.html">AUSTRÁLIA <span>INTERCÂMBIOS</span></a>
+            <nav class="menu">
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html">Loja</a>
+                <a href="contato.html" class="ativo">Contato</a>
+                <a href="carrinho.html" class="menu-carrinho" id="carrinho-topo">Carrinho (<span id="carrinho-qtd">0</span>) <span class="menu-total" id="carrinho-total">A$ 0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="faixa">
+        <div class="faixa-interno">
+            <h1>Contato</h1>
+            <p>Estamos prontos para te ajudar.</p>
+        </div>
+    </section>
+
+    <section class="bloco">
+        <div class="conteudo">
+            <div class="contato-grid">
+                <div class="contato-lateral">
+                    <h2>Fale conosco</h2>
+                    <p>Preencha o formulário com a cidade e o tipo de programa que você procura e a nossa equipe entra em contato.</p>
+                    <ul>
+                        <li>Sydney</li>
+                        <li>Gold Coast</li>
+                        <li>Perth</li>
+                    </ul>
+                </div>
+                <form class="formulario">
+                    <div class="inteiro"><label for="nome">Nome completo</label><input type="text" id="nome" required></div>
+                    <div><label for="email">E-mail</label><input type="email" id="email" required></div>
+                    <div><label for="tel">Telefone</label><input type="tel" id="tel"></div>
+                    <div><label for="cidade">Cidade de interesse</label>
+                        <select id="cidade">
+                            <option value="sydney">Sydney</option>
+                            <option value="perth">Perth</option>
+                            <option value="goldcoast">Gold Coast</option>
+                        </select>
+                    </div>
+                    <div><label for="data">Data pretendida</label><input type="date" id="data"></div>
+                    <div><label for="meses">Duração (meses)</label><input type="number" id="meses" min="1" max="12"></div>
+                    <div class="opcoes"><label>Tipo de programa</label>
+                        <input type="radio" name="tipo" value="estudo" id="estudo"> <label for="estudo">Estudo</label>
+                        <input type="radio" name="tipo" value="trabalho" id="trabalho"> <label for="trabalho">Trabalho</label>
+                    </div>
+                    <div class="inteiro"><label for="msg">Mensagem</label><textarea id="msg" rows="5"></textarea></div>
+                    <div class="inteiro"><button type="submit" class="botao botao-grande">ENVIAR AGORA</button></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <a href="#topo" class="voltar">Voltar ao topo</a>
+
+    <footer class="rodape">
+        <div class="rodape-grid">
+            <div>
+                <h4>Austrália Intercâmbios</h4>
+                <p>Planos de intercâmbio, hospedagem e passagem para Sydney, Gold Coast e Perth.</p>
+            </div>
+            <div>
+                <h4>Páginas</h4>
+                <a href="../index.html">Home</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="destino.html">Destinos</a>
+                <a href="loja.html">Loja</a>
+            </div>
+            <div>
+                <h4>Contato</h4>
+                <a href="contato.html">Fale com a gente</a>
+            </div>
+        </div>
+        <p class="rodape-fim">Austrália Intercâmbios | Participantes: Arthur João Ganzer e Christian Nicolao</p>
+    </footer>
+
+    <script src="../js/carrinho.js"></script>
+</body>
+</html>
